@@ -37,7 +37,7 @@ A battery and solar powered node that records sound on four microphones. Several
 
 ## What revision A taught me
 
-- **Microphones.** Only 5 of the 16 microphones worked reliably. The failures were spread at random over positions and boards, which points away from the schematic and footprint. Contamination of the sound ports during assembly or handling is the likely cause, but it is not proven. Revision B moves to a sealed microphone and gives the assembler explicit "no wash, no air blow" instructions.
+- **Microphones.** Only 5 of the 16 microphones worked reliably. The failures were spread at random over positions and boards, which points away from the schematic and footprint. Contamination of the sound ports during assembly or handling is the likely cause, but it is not proven. Revision B will move to a sealed microphone and give the assembler explicit "no wash, no air blow" instructions.
 - **GNSS antenna.** Revision A has no supply for an active antenna, so it needs a passive one. Revision B adds the bias circuit.
 
 ## Not validated yet
